@@ -22,8 +22,11 @@ Datamining-2026-2/
 ## Dataset
 
 Goodbooks-10k
+
 원저작자: Zygmunt Zajac
+
 출처: https://github.com/zygmuntz/goodbooks-10k
+
 라이선스: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## Algorithms
