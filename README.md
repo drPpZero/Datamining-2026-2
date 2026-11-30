@@ -74,7 +74,7 @@ python main.py --seed 1111 --books 2222 --users 3333
 
 book cluster 별 tag를 분석한 ```cluster_tags.csv```
  
-k-mean clustering의 k 값 별 validation set 평가를 저장한 ```k_validation.csv```
+k-means clustering의 k 값 별 validation set 평가를 저장한 ```k_validation.csv```
 
 최종 평가 결과를 저장한 ```test_results.csv```
 
